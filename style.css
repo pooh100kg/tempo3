@@ -274,20 +274,33 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .container { padding: 0 20px; } 
     
     h1 { 
-        font-size: 13vw; 
+        font-size: 11.5vw; /* Увеличено, чтобы плотно сидеть в 2 строки */
         margin-bottom: 25px; 
-        letter-spacing: -0.04em;
-        line-height: 0.95;
+        letter-spacing: -0.04em; /* Плотнее буквы */
+        line-height: 1; /* Плотнее строки */
     } 
     h2 { font-size: 2rem; margin-bottom: 30px; }
     h3 { font-size: 1.8rem; }
-    p { font-size: 0.95rem; }
-
-    #hero-status {
-        font-size: 0.65rem;
-        padding: 6px 16px;
-        margin-bottom: 25px;
+    
+    /* Описание теперь маленькое и серое (иерархия) */
+    #hero-desc {
+        font-size: 0.85rem; 
+        line-height: 1.4;
+        max-width: 90%;
+        opacity: 0.7; /* Прозрачность для контраста */
+        margin-bottom: 30px; 
     }
+
+    .status-pill {
+        padding: 4px 12px; 
+        gap: 8px;
+        margin-bottom: 25px;
+        font-size: 0.55rem;
+        width: auto;
+        max-width: 100%;
+        display: inline-flex;
+    }
+    .dot { width: 4px; height: 4px; }
     
     .projects-grid, .clients-grid { 
         display: flex;
@@ -297,7 +310,7 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
         grid-template-columns: none;
         gap: 15px;
         margin: 0 -20px;
-        padding: 0 20px 20px 20px;
+        padding: 0 7.5vw 20px 7.5vw;
         scrollbar-width: none;
     }
     .projects-grid::-webkit-scrollbar, .clients-grid::-webkit-scrollbar { display: none; }
@@ -314,11 +327,11 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .modal-content { width: 100%; border-radius: 0; aspect-ratio: auto; height: auto; max-height: 80vh; }
     #close-modal-btn { top: 10px; right: 10px; width: 40px; height: 40px; font-size: 1rem; }
     
-    .accordion-trigger { font-size: 1.1rem; padding: 20px 0; }
+    .accordion-trigger { font-size: 1.1rem; padding: 20px 0 20px 35px; }
     .plus-icon { font-size: 1.3rem; margin-right: 5px; }
     
     .btn-wrapper { 
-        margin-top: 30px; 
+        margin-top: 20px; 
         display: flex; 
         flex-direction: row; 
         justify-content: space-between;
