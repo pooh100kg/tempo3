@@ -274,10 +274,10 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .container { padding: 0 20px; } 
     
     h1 { 
-        font-size: 13vw; 
+        font-size: 13.5vw; 
         margin-bottom: 25px; 
         letter-spacing: -0.04em;
-        line-height: 0.95;
+        line-height: 0.9;
     } 
     h2 { font-size: 2rem; margin-bottom: 30px; }
     h3 { font-size: 1.8rem; }
@@ -297,7 +297,8 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
         grid-template-columns: none;
         gap: 15px;
         margin: 0 -20px;
-        padding: 0 20px 20px 20px;
+        /* Center calculation: Card is 85vw. Remaining space is 15vw. Padding each side is 7.5vw */
+        padding: 0 7.5vw 20px 7.5vw;
         scrollbar-width: none;
     }
     .projects-grid::-webkit-scrollbar, .clients-grid::-webkit-scrollbar { display: none; }
@@ -314,7 +315,7 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .modal-content { width: 100%; border-radius: 0; aspect-ratio: auto; height: auto; max-height: 80vh; }
     #close-modal-btn { top: 10px; right: 10px; width: 40px; height: 40px; font-size: 1rem; }
     
-    .accordion-trigger { font-size: 1.1rem; padding: 20px 0; }
+    .accordion-trigger { font-size: 1.1rem; padding: 20px 0 20px 35px; }
     .plus-icon { font-size: 1.3rem; margin-right: 5px; }
     
     .btn-wrapper { 
