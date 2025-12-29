@@ -274,20 +274,34 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .container { padding: 0 20px; } 
     
     h1 { 
-        font-size: 13vw; 
-        margin-bottom: 25px; 
-        letter-spacing: -0.04em;
-        line-height: 0.95;
+        font-size: 10.5vw; 
+        margin-bottom: 15px; /* Уменьшили отступ до описания, чтобы они были как единый блок */
+        letter-spacing: -0.03em;
+        line-height: 1.1;
     } 
     h2 { font-size: 2rem; margin-bottom: 30px; }
     h3 { font-size: 1.8rem; }
-    p { font-size: 0.95rem; }
+    
+    /* Тот самый серый текст описания - иерархия */
+    #hero-desc {
+        font-size: 0.85rem; 
+        line-height: 1.4;
+        max-width: 90%;
+        opacity: 0.8;
+        margin-bottom: 30px; /* Отступ до кнопок */
+    }
 
     #hero-status {
-        font-size: 0.65rem;
-        padding: 6px 16px;
-        margin-bottom: 25px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.55rem; /* Очень маленький аккуратный шрифт */
+        padding: 4px 12px; /* Маленькие отступы */
+        margin-bottom: 20px;
+        width: auto;
+        border-width: 1px;
     }
+    .dot { width: 4px; height: 4px; } /* Точка тоже аккуратнее */
     
     .projects-grid, .clients-grid { 
         display: flex;
@@ -297,7 +311,7 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
         grid-template-columns: none;
         gap: 15px;
         margin: 0 -20px;
-        padding: 0 20px 20px 20px;
+        padding: 0 7.5vw 20px 7.5vw;
         scrollbar-width: none;
     }
     .projects-grid::-webkit-scrollbar, .clients-grid::-webkit-scrollbar { display: none; }
@@ -314,11 +328,11 @@ footer { padding: 60px 0 30px 0; display: flex; flex-direction: column; justify-
     .modal-content { width: 100%; border-radius: 0; aspect-ratio: auto; height: auto; max-height: 80vh; }
     #close-modal-btn { top: 10px; right: 10px; width: 40px; height: 40px; font-size: 1rem; }
     
-    .accordion-trigger { font-size: 1.1rem; padding: 20px 0; }
+    .accordion-trigger { font-size: 1.1rem; padding: 20px 0 20px 35px; }
     .plus-icon { font-size: 1.3rem; margin-right: 5px; }
     
     .btn-wrapper { 
-        margin-top: 30px; 
+        margin-top: 20px; /* Чуть ближе к тексту */
         display: flex; 
         flex-direction: row; 
         justify-content: space-between;
